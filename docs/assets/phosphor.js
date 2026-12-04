@@ -1,0 +1,1 @@
+(()=>{let ph='green';try{localStorage.removeItem('hutch-1-console');ph=localStorage.getItem('hutch-1-phosphor')||ph}catch{}if(ph==='amber')document.body.classList.add('phos-amber');document.title='CONTINUANCE 0.47-PROTO · HUTCH-1';})();

@@ -1,0 +1,26 @@
+body { margin: 0; background: #2a2a24; color: #1b1a14; font: 17px/1.55 "Courier New", monospace; }
+.pad {
+    max-width: 860px;
+    margin: 28px auto;
+    padding: 34px 40px 40px 78px;
+    background: #f8e98c repeating-linear-gradient(transparent 0 26px, #9fb7d8 26px 27px);
+    box-shadow: 0 10px 40px #000a;
+    position: relative;
+    overflow-wrap: anywhere;
+}
+.pad::before { content: ""; position: absolute; left: 58px; inset-block: 0; width: 2px; background: #d98b8b; }
+h1 { font-size: 15px; letter-spacing: .18em; margin: 0 0 4px; }
+.hd { font-size: 13px; margin-bottom: 18px; }
+h2 { font-size: 14px; letter-spacing: .14em; margin: 26px 0 6px; border-bottom: 1px solid #6f6a3a; }
+ul { list-style: none; padding: 0; margin: 0; }
+li { margin-bottom: 14px; }
+a { color: #1b2f66; font-weight: bold; }
+.meta, .stats, .margin { display: block; font-size: 13px; }
+.margin, .sig { font-family: "Bradley Hand", "Segoe Script", cursive; color: #1d3a8a; margin-top: 2px; }
+.margin { font-size: 18px; }
+.sig { font-size: 24px; margin-top: 26px; }
+.stats { color: #6a6440; font-size: 11px; }
+@media (max-width: 700px) {
+    .pad { margin: 0; padding: 24px 18px 32px 31px; }
+    .pad::before { left: 17px; }
+}
